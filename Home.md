@@ -1,0 +1,1 @@
+Welcome to the LuaP3DLib wiki! This is a Lua library designed to work with [Lucas' Simpsons Hit & Run Mod Launcher](https://modbakery.donutteam.com/releases/view/lucas-mod-launcher) to facilitate dynamic Pure3D edits in mods.
