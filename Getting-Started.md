@@ -1,7 +1,7 @@
 # Configuring a Simpsons: Hit and Run mod
 
 ## 1) Configuring metadata
-The first step is configuring the [Custom Files](http://docs.donutteam.com/docs/lucasmodlauncher/hacks/cf/intro) hack. To do this, in the `Miscellaneous` header of your mod's `Meta.ini`, you need to add a `RequiredHack` line. In this same file is where you add the required credits:
+The first step is configuring the [Custom Files](https://docs.donutteam.com/docs/lucasmodlauncher/hacks/cf/intro) hack. To do this, in the `Miscellaneous` header of your mod's `Meta.ini`, you need to add a `RequiredHack` line. In this same file is where you add the required credits:
 ```ini
 [Miscellaneous]
 Title=Lua P3D Lib Example
@@ -64,10 +64,10 @@ To test your script, open a command line and run `lua.exe Path/To/Script.lua`. F
 
 ## 2) Creating the mod launcher functions
 LuaP3DLib uses the following mod launcher functions:
-* [Exists](http://docs.donutteam.com/docs/lucasmodlauncher/hacks/cf/lua-scripting/custom-functions/exists)
-* [DirectoryGetEntries](http://docs.donutteam.com/docs/lucasmodlauncher/hacks/cf/lua-scripting/custom-functions/directorygetentries)
-* [GetFileExtension](http://docs.donutteam.com/docs/lucasmodlauncher/hacks/cf/lua-scripting/custom-functions/getfileextension)
-* [ReadFile](docs.donutteam.com/docs/lucasmodlauncher/hacks/cf/lua-scripting/custom-functions/readfile)
+* [Exists](https://docs.donutteam.com/docs/lucasmodlauncher/hacks/cf/lua-scripting/custom-functions/exists)
+* [DirectoryGetEntries](https://docs.donutteam.com/docs/lucasmodlauncher/hacks/cf/lua-scripting/custom-functions/directorygetentries)
+* [GetFileExtension](https://docs.donutteam.com/docs/lucasmodlauncher/hacks/cf/lua-scripting/custom-functions/getfileextension)
+* [ReadFile](https://docs.donutteam.com/docs/lucasmodlauncher/hacks/cf/lua-scripting/custom-functions/readfile)
 
 We can recreate these in Lua in order to make the library function.
 
