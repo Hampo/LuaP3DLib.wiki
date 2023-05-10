@@ -58,7 +58,7 @@ Sometimes, when testing or doing bulk P3D edits for example, you will want to us
 ## 1) Getting the Lua binary
 The mod launcher uses Lua 5.3.3, so that is the version the library is built for. It should be compatible with other versions, but if you want certainty your code is compatible, I recommend using this version.
 
-You can download the compiled binaries [Sourceforge](https://luabinaries.sourceforge.net/), with 5.3.3 being available [here](https://sourceforge.net/projects/luabinaries/files/5.3.3/Tools%20Executables/).
+You can download the compiled binaries [Sourceforge](https://luabinaries.sourceforge.net/), with 5.3.5 being available [here](https://sourceforge.net/projects/luabinaries/files/5.3.5/Tools%20Executables/).
 
 To test your script, open a command line and run `lua.exe Path/To/Script.lua`. For example, `lua.exe Test.lua`, if your script is called `Test.lua` and is in the same directory as `Lua.exe`.
 
