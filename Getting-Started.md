@@ -34,7 +34,7 @@ Group=LuaP3DLib
 ## 2) Adding the LuaP3DLib files
 Now that you have a base mod, the next step is to add the LuaP3DLib files. In the root directory, create a folder called `Resources`, and then another folder called `lib` inside of that one. Download `P3D.zip` from the [latest release](https://github.com/Hampo/LuaP3DLib/releases/latest) and extract to the `lib` folder. You should end up with a file at `ModPath/Resources/lib/P3D2.lua` and a directory at `ModPath/Resources/lib/P3DChunks`.
 
-*Note: If you want to save some space, and minorly improve efficiency on mod launch, you can go into the `P3DChunks` folder and delete and chunk type you're not using.*
+*Note: If you want to save some space, and minorly improve efficiency on mod launch, you can go into the `P3DChunks` folder and delete any chunk type you're not using.*
 
 ## 3) Loading LuaP3DLib
 Now that `Custom Files` is enabled, and the LuaP3DLib files are present, the next step is to load the library in your mod. To do this, create a file called `CustomFiles.lua` in the same root directory as `Meta.ini`. This file is executed on mod launch, and is where we'll load our library.
