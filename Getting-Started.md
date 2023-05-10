@@ -55,7 +55,14 @@ Your mod is now configured to use the LuaP3DLib in any path handlers or other Lu
 # Configuring an external Lua environment
 Sometimes, when testing or doing bulk P3D edits for example, you will want to use the library in a standalone Lua environment, without the custom mod launcher functions. To do this, you have to create the required functions yourself.
 
-## 1) Creating the mod launcher functions
+## 1) Getting the Lua binary
+The mod launcher uses Lua 5.3.3, so that is the version the library is built for. It should be compatible with other versions, but if you want certainty your code is compatible, I recommend using this version.
+
+You can download the compiled binaries [Sourceforge](https://luabinaries.sourceforge.net/), with 5.3.3 being available [here](https://sourceforge.net/projects/luabinaries/files/5.3.3/Tools%20Executables/).
+
+To test your script, open a command line and run `lua.exe Path/To/Script.lua`. For example, `lua.exe Test.lua`, if your script is called `Test.lua` and is in the same directory as `Lua.exe`.
+
+## 2) Creating the mod launcher functions
 LuaP3DLib uses the following mod launcher functions:
 * [Exists](http://docs.donutteam.com/docs/lucasmodlauncher/hacks/cf/lua-scripting/custom-functions/exists)
 * [DirectoryGetEntries](http://docs.donutteam.com/docs/lucasmodlauncher/hacks/cf/lua-scripting/custom-functions/directorygetentries)
@@ -120,7 +127,7 @@ end
 ```
 *Note: `Exists` and `DirectoryGetEntires` only work on Windows.*
 
-## 2) Loading LuaP3DLib
+## 3) Loading LuaP3DLib
 The better way to load LuaP3DLib, outside of the mod launcher environment, is to use the `require` function. To do this, you need to configure your `package.path`.
 
 For this example, I have the files extracted from `P3D.zip` in a folder at `S:\\LuaP3DLib`.
